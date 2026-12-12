@@ -1,16 +1,30 @@
-## Hi there 👋
+# Benyamin Ghafouri
 
-<!--
-**BenyaminGhafouri/BenyaminGhafouri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science | Competitive Programming | Software Development
 
-Here are some ideas to get you started:
+I'm a Computer Science student with a strong interest in algorithmic problem-solving and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My primary focus is on developing problem-solving skills, strengthening my understanding of algorithms and data structures, and improving my programming abilities through competitive programming.
+
+### Technical Interests
+- Algorithms & Data Structures
+- Competitive Programming
+- Problem Solving
+- Software Engineering
+
+### Programming Languages
+- **C++** — Primary programming language
+- **Python** — Basic familiarity
+
+### Current Focus
+- Algorithmic problem-solving
+- Data structures and algorithms
+- Competitive programming contests
+- Writing efficient and maintainable code
+
+### Connect
+- GitHub: [@YOUR_USERNAME](https://github.com/BenyaminGhafouri)
+
+---
+
+*Focused on learning, problem-solving, and continuous improvement.*
