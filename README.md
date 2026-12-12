@@ -23,7 +23,7 @@ My primary focus is on developing problem-solving skills, strengthening my under
 - Writing efficient and maintainable code
 
 ### Connect
-- GitHub: [@YOUR_USERNAME](https://github.com/BenyaminGhafouri)
+- GitHub: (https://github.com/BenyaminGhafouri)
 
 ---
 
