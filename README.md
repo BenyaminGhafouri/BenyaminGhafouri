@@ -1,30 +1,33 @@
 # Benyamin Ghafouri
 
-### Computer Science | Competitive Programming | Software Development
+### Computer Science Student | Competitive Programmer
 
-I'm a Computer Science student with a strong interest in algorithmic problem-solving and software engineering.
+Interested in algorithms, data structures, and software development.
 
-My primary focus is on developing problem-solving skills, strengthening my understanding of algorithms and data structures, and improving my programming abilities through competitive programming.
+I enjoy solving challenging problems and continuously improving my programming and problem-solving skills through competitive programming.
+
+---
 
 ### Technical Interests
 - Algorithms & Data Structures
 - Competitive Programming
-- Problem Solving
-- Software Engineering
+- Algorithmic Problem Solving
+- Software Development
 
 ### Programming Languages
-- **C++** — Primary programming language
-- **Python** — Basic familiarity
+- **C++** — Primary
+- **Python** — Basic
 
 ### Current Focus
-- Algorithmic problem-solving
-- Data structures and algorithms
-- Competitive programming contests
+- Improving algorithmic thinking
+- Practicing competitive programming
+- Learning advanced data structures and algorithms
 - Writing efficient and maintainable code
 
-### Connect
-- GitHub: (https://github.com/BenyaminGhafouri)
+### Profiles
+- [GitHub](https://github.com/BenyaminGhafouri)
+- [Codeforces](https://codeforces.com/profile/BENYA_min)
 
 ---
 
-*Focused on learning, problem-solving, and continuous improvement.*
+*Learn. Build. Improve.*
